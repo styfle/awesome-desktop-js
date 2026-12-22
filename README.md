@@ -76,6 +76,7 @@ A curated list of awesome packages and frameworks for implementing JavaScript ap
 * [nbin](https://github.com/cdr/nbin) - a cli which compiles your Node.js app into a single executable
 * [boxednode](https://github.com/mongodb-js/boxednode) - a cli (and API) which compiles your Node.js file into a single executable
 * [caxa](https://github.com/leafac/caxa) - a cli (and API) which compiles your Node.js app into a single executable
+* [banderole](https://github.com/zhom/banderole) - a cli which bundles your Node.js app, its dependencies and a stock Node binary into a single executable (Linux, Windows, macOS)
 
 ## License
 
